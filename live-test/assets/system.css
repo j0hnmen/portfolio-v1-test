@@ -934,3 +934,13 @@ html.src .hvx .hvx-s::before{content:"<p> ";color:var(--c-acc)}
 html.src .hvx .hvx-s::after{content:" </p>";color:var(--c-acc)}
 html.src .hvx .hvx-pin{outline:1px dashed var(--c-line);outline-offset:-12px}
 @media (max-width:760px){html.src .hvx :is(.hvx-w,.hvx-w span){font-size:clamp(40px,13vw,90px)!important}}
+
+/* canvas : cartes projet, même structure que les cards de la couverture du PDF « Selected campaigns » */
+.cv .frame .fb.fbc{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px rgba(32,32,32,.06),0 34px 70px -38px rgba(32,32,32,.5)}
+.cv .frame .fb.fbc .ci{margin:12px 12px 0;border-radius:12px;overflow:hidden}
+.cv .frame .fb.fbc .ci img{width:100%;aspect-ratio:36/25;object-fit:cover;display:block;pointer-events:none}
+.cv .frame .fb.fbc .cb{padding:18px 23px 22px}
+.cv .frame .fb.fbc .ct{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:46px;line-height:.95;letter-spacing:-.005em;color:var(--ink);margin:0}
+.cv .frame .fb.fbc .cr{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:14px;padding-top:14px;border-top:1px solid rgba(32,32,32,.14);font-family:var(--text);font-size:19px;line-height:1.25}
+.cv .frame .fb.fbc .cr span:first-child{color:var(--ink)}
+.cv .frame .fb.fbc .cr span:last-child{color:var(--blue);white-space:nowrap}
