@@ -944,3 +944,7 @@ html.src .hvx .hvx-pin{outline:1px dashed var(--c-line);outline-offset:-12px}
 .cv .frame .fb.fbc .cr{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:14px;padding-top:14px;border-top:1px solid rgba(32,32,32,.14);font-family:var(--text);font-size:19px;line-height:1.25}
 .cv .frame .fb.fbc .cr span:first-child{color:var(--ink)}
 .cv .frame .fb.fbc .cr span:last-child{color:var(--blue);white-space:nowrap}
+
+/* test : rôle et date en petit, au-dessus de l'image */
+.cv .frame .fb.fbc > .cr{margin:0;padding:13px 16px 11px;border-top:0;font-size:15px;line-height:1.2}
+.cv .frame .fb.fbc > .cr + .ci{margin-top:0}
