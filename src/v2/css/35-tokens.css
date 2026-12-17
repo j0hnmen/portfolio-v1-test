@@ -1,0 +1,78 @@
+/* ==========================================================================
+   TOKENS — source unique des valeurs du site (miroir des variables Figma).
+   Toute valeur de couleur, taille, espacement ou rayon passe par ici.
+   ========================================================================== */
+:root {
+  /* Couleurs */
+  --ink: #202020;                    /* encre : titres et texte */
+  --ink-2: rgba(32, 32, 32, 0.64);   /* texte secondaire */
+  --ink-3: rgba(32, 32, 32, 0.42);   /* méta, légendes */
+  --bg: #f2f1ee;                     /* papier (fond de page) */
+  --paper: #ffffff;                  /* surface : cartes */
+  --blue: #564fff;                   /* bleu de marque */
+  --blue-deep: #1c14f2;              /* fin du dégradé bleu */
+  --green: #3be9ce;
+  --yellow: #fff186;
+  --live: #ee3b2f;
+  --on-dark: #ffffff;
+  --on-dark-2: rgba(255, 255, 255, 0.64);
+  --grad-blue: linear-gradient(180deg, #5751ff 0%, var(--blue-deep) 100%);
+  --lav: var(--blue);
+  --violet: var(--blue);
+  --green-ink: var(--green);
+
+  /* Typo : familles */
+  --display: "Mozer", "Archivo DA", Impact, sans-serif;
+  --text: "Akke DA", "Newsreader DA", Georgia, serif;
+
+  /* Typo : échelle (10 tailles en desktop) */
+  --fs-13: 13px;  /* micro */
+  --fs-15: 15px;  /* petit, label, bouton S */
+  --fs-17: 17px;  /* texte, bouton L */
+  --fs-20: 20px;  /* chapô */
+  --fs-24: 24px;  /* sur-titre */
+  --fs-h4: 32px;  /* titre de bloc */
+  --fs-h3: 48px;  /* titre de carte */
+  --fs-h2: 72px;  /* titre de section */
+  --fs-h1: 96px;  /* titre de page, appel final */
+  --fs-display: 144px; /* hero */
+  --fs-eyebrow: var(--fs-24);
+  --track-display: -0.01em;
+
+  /* Grille */
+  --container: 1200px;
+  --gutter: 64px;
+
+  /* Espacements */
+  --s-4: 4px; --s-8: 8px; --s-12: 12px; --s-16: 16px; --s-24: 24px; --s-32: 32px;
+  --s-48: 48px; --s-64: 64px; --s-96: 96px; --s-128: 128px; --s-160: 160px;
+  --section: var(--s-160);       /* espace entre deux sections */
+  --section-tight: var(--s-96);  /* sections liées (problème -> solution) */
+  --title-gap: var(--s-48);      /* titre -> contenu */
+  --hero-top: var(--s-128);      /* haut de page sous l'en-tête */
+  --eyebrow-gap: var(--s-16);    /* sur-titre -> titre */
+
+  /* Rayons */
+  --r-xs: 4px; --r-s: 8px; --r-m: 16px; --r-l: 28px; --r-pill: 999px;
+
+  /* Ombres */
+  --shadow-rest: 0 1px 2px rgba(32, 32, 32, 0.06), 0 8px 24px rgba(32, 32, 32, 0.08);
+  --shadow-lift: 0 2px 4px rgba(32, 32, 32, 0.08), 0 18px 40px rgba(32, 32, 32, 0.14);
+
+  /* Boutons */
+  --btn-h: 56px; --btn-px: 28px; --btn-fs: var(--fs-17);
+  --btn-s-h: 44px; --btn-s-px: 20px; --btn-s-fs: var(--fs-15);
+  --btn-icon: 52px;
+}
+@media (max-width: 1024px) {
+  :root { --gutter: 40px; --fs-display: 112px; --fs-h1: 80px; --fs-h2: 56px; --fs-h3: 40px; }
+}
+@media (max-width: 760px) {
+  :root {
+    --gutter: 20px;
+    --fs-display: 56px; --fs-h1: 48px; --fs-h2: 40px; --fs-h3: 32px; --fs-h4: 24px;
+    --fs-eyebrow: var(--fs-20);
+    --section: var(--s-96); --section-tight: var(--s-64); --hero-top: var(--s-96); --title-gap: var(--s-32);
+    --btn-h: 52px; --btn-px: 24px;
+  }
+}
