@@ -26,7 +26,20 @@ function mapColor(rgb, alpha, prop) {
 const TEXT = [13, 15, 17, 20, 24];
 function snapFs(px) { if (px < 12 || px >= 28) return null; if (px <= 13.5) return 13; if (px <= 15.5) return 15; if (px <= 18.5) return 17; if (px <= 21.5) return 20; return 24; }
 function snapR(px) { if (px === 0) return null; if (px <= 5) return 'var(--r-xs)'; if (px <= 11) return 'var(--r-s)'; if (px <= 20) return 'var(--r-m)'; if (px <= 40) return 'var(--r-l)'; if (px >= 90) return 'var(--r-pill)'; return null; }
+// --- !important : retirés sauf ceux listés dans tools/keep-important.json (rendu vérifié par tools/restore.py)
+const KEEP = new Set(fs.existsSync('tools/keep-important.json') ? JSON.parse(fs.readFileSync('tools/keep-important.json', 'utf8')) : []);
+const STRIP = process.env.STRIP !== '0';
+const STATE = /:(hover|focus|focus-visible|focus-within|active|checked|target|disabled)|\.(on|open|opened|active|show|hide|hidden|playing|dragging|sel|cur|expanded|visible|pinned|is-[\w-]+|has-[\w-]+)\b|html\.(touch|src|rm)/;
+const manifest = []; let curFile = '';
 const plugin = () => ({ postcssPlugin: 'snap', Declaration(d) {
+  if (d.important) {
+    const id = curFile + ':' + manifest.length;
+    let media = ''; for (let n = d.parent.parent; n && n.type !== 'root'; n = n.parent) if (n.type === 'atrule') media = n.name + ' ' + n.params + ' ' + media;
+    const sel = d.parent.selector || '';
+    const keep = KEEP.has(id) || d.prop.startsWith('--') || STATE.test(sel) || /reduced-motion|print/.test(media) || d.parent.type !== 'rule';
+    manifest.push({ id, sel, prop: d.prop, media: media.trim(), kept: keep });
+    if (STRIP && !keep) { d.important = false; bump('important retiré'); } else bump('important gardé');
+  }
   if (d.parent.type === 'rule' && d.parent.selector === ':root') return;
   const p = d.prop;
   if (['color', 'background-color', 'border-color', 'fill', 'stroke', 'background', 'border', 'border-top', 'border-bottom', 'outline', 'box-shadow', 'text-decoration-color', 'caret-color'].includes(p)) {
@@ -62,8 +75,10 @@ const plugin = () => ({ postcssPlugin: 'snap', Declaration(d) {
 }});
 plugin.postcss = true;
 for (const [k, out] of Object.entries(src)) {
+  curFile = k;
   const css = fs.readFileSync(`legacy/${k}.p.css`, 'utf8');
   const res = postcss([plugin]).process(css, { from: undefined }).css;
   fs.writeFileSync(`css/${out}.css`, `/* Généré par tools/codemod.mjs depuis legacy/${k}.p.css — ne pas éditer à la main. */\n` + res);
 }
+fs.writeFileSync('tools/important-manifest.json', JSON.stringify(manifest));
 console.log(Object.entries(stats).sort((a, b) => b[1] - a[1]).map(([k, v]) => v + ' ' + k).join('\n'));

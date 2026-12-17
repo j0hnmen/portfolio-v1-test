@@ -1123,7 +1123,7 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 }
 @media (hover: hover) and (pointer: fine) {
   html.cc :where(.page) *:not(:where(.aosx, .aosx *)) {
-    cursor: none !important;
+    cursor: none;
   }
 }
 :where(.page) .stack {
@@ -2179,11 +2179,11 @@ html:not([lang="fr"]) :where(.page) .fr-only {
   }
 }
 :where(.page) .hero:not(:where(.aosx, .aosx *)) {
-  padding-top: clamp(96px, 12vh, 130px) !important;
+  padding-top: clamp(96px, 12vh, 130px);
 }
 :where(.page) .end:not(:where(.aosx, .aosx *)) {
-  padding-top: clamp(120px, 17vh, 190px) !important;
-  padding-bottom: 0 !important;
+  padding-top: clamp(120px, 17vh, 190px);
+  padding-bottom: 0;
 }
 :where(.page) .menu {
   isolation: isolate;
@@ -2241,12 +2241,12 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 :where(.page) .end .h:not(:where(.aosx, .aosx *)),
 :where(.page) .abh,
 :where(.page) .cth {
-  font-size: var(--fs-display) !important;
-  line-height: 0.86 !important;
+  font-size: var(--fs-display);
+  line-height: 0.86;
 }
 :where(.page) .h2:not(:where(.aosx, .aosx *)) {
-  font-size: var(--fs-h2) !important;
-  line-height: 0.95 !important;
+  font-size: var(--fs-h2);
+  line-height: 0.95;
 }
 :where(.page) .abrows b,
 :where(.page) .abcols b,
@@ -2256,8 +2256,8 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 :where(.page) .hsub .sub,
 :where(.page) .hero .sub:not(:where(.aosx, .aosx *)),
 :where(.page) section p.sub:not(:where(.aosx, .aosx *)) {
-  font-size: var(--fs-h4) !important;
-  line-height: 1.02 !important;
+  font-size: var(--fs-h4);
+  line-height: 1.02;
 }
 :where(.page) .abt .abtlead:not(:where(.aosx, .aosx *)),
 :where(.page) .abld,
@@ -2266,32 +2266,32 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 :where(.page) .fcd:not(:where(.aosx, .aosx *)),
 :where(.page) .abrows span,
 :where(.page) .abcols p {
-  font-size: var(--fs-20) !important;
-  line-height: 1.45 !important;
+  font-size: var(--fs-20);
+  line-height: 1.45;
 }
 :where(.page) .ctwhere,
 :where(.page) .ctc small {
-  font-size: var(--fs-13) !important;
-  line-height: 1.35 !important;
+  font-size: var(--fs-13);
+  line-height: 1.35;
 }
 :where(.page) .eb:not(:where(.aosx, .aosx *)),
 :where(.page) .whead .eb {
-  font-size: var(--fs-h4) !important;
-  line-height: 1.15 !important;
-  text-transform: none !important;
-  letter-spacing: 0 !important;
+  font-size: var(--fs-h4);
+  line-height: 1.15;
+  text-transform: none;
+  letter-spacing: 0;
 }
 :where(.page) .svc:not(:where(.aosx, .aosx *)),
 :where(.page) .ctp {
-  font-size: var(--fs-20) !important;
+  font-size: var(--fs-20);
 }
 :where(.page) {
   overscroll-behavior-x: none;
 }
 :where(.page) .mrow b.d,
 :where(.page) .mrow b.d span {
-  font-size: var(--fs-display) !important;
-  line-height: 0.86 !important;
+  font-size: var(--fs-display);
+  line-height: 0.86;
 }
 :where(.page) .plan h3,
 :where(.page) .oh h3.d,
@@ -2299,12 +2299,12 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 :where(.page) .fq summary span,
 :where(.page) .foh2 b.d,
 :where(.page) .ctc b {
-  font-size: var(--fs-h4) !important;
-  line-height: 1.05 !important;
+  font-size: var(--fs-h4);
+  line-height: 1.05;
 }
 :where(.page) .ctc b {
-  font-family: var(--display, "Mozer", "Mozer"), sans-serif !important;
-  font-weight: 800 !important;
+  font-family: var(--display, "Mozer", "Mozer"), sans-serif;
+  font-weight: 800;
   text-transform: uppercase;
 }
 :where(.page) .hl,
@@ -2315,11 +2315,11 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 :where(.page) .mrow > span,
 :where(.page) .more,
 :where(.page) p.more {
-  font-size: var(--fs-20) !important;
-  line-height: 1.45 !important;
+  font-size: var(--fs-20);
+  line-height: 1.45;
 }
 :where(.page) .oneh small.pz {
-  font-size: var(--fs-13) !important;
+  font-size: var(--fs-13);
 }
 :where(.page) li.y,
 :where(.page) li.n:not(:where(.aosx, .aosx *)),
@@ -2357,32 +2357,32 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 }
 :where(.page) .bar .lb,
 :where(.page) span.lb {
-  font-size: var(--fs-20) !important;
+  font-size: var(--fs-20);
 }
 :where(.page) .sk summary .tx,
 :where(.page) summary .tx {
-  font-size: var(--fs-h4) !important;
-  line-height: 1.2 !important;
+  font-size: var(--fs-h4);
+  line-height: 1.2;
 }
 :where(.page) .eb:not(:where(.aosx, .aosx *)) {
-  margin-bottom: 18px !important;
+  margin-bottom: 18px;
 }
 :where(.page) .abtlead:not(:where(.aosx, .aosx *)),
 :where(.page) .abld,
 :where(.page) .ctl {
-  max-width: 46ch !important;
-  margin-top: clamp(32px, 4.4vh, 48px) !important;
+  max-width: 46ch;
+  margin-top: clamp(32px, 4.4vh, 48px);
 }
 :where(.page) .abtcta:not(:where(.aosx, .aosx *)),
 :where(.page) .ctin .ctopts {
   margin-top: clamp(36px, 4.8vh, 52px) !important;
 }
 :where(.page) .svcs:not(:where(.aosx, .aosx *)) {
-  margin-top: clamp(36px, 4.8vh, 52px) !important;
-  gap: 10px !important;
+  margin-top: clamp(36px, 4.8vh, 52px);
+  gap: 10px;
 }
 :where(.page) .abt .svcs:not(:where(.aosx, .aosx *)) {
-  max-width: 1240px !important;
+  max-width: 1240px;
 }
 :where(.page) .intro,
 :where(.page) .intro.big,
@@ -2395,9 +2395,9 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 }
 :where(.page) .flinks a:not(:where(.aosx, .aosx *)),
 :where(.page) .flinks a span:not(:where(.aosx, .aosx *)) {
-  font-family: var(--text) !important;
-  font-weight: 400 !important;
-  letter-spacing: 0 !important;
+  font-family: var(--text);
+  font-weight: 400;
+  letter-spacing: 0;
 }
 :where(.page) .mono:hover:not(:where(.aosx, .aosx *)) {
   transform: scale(1.04) !important;
@@ -2429,10 +2429,10 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 :where(.page) .fe .fc:not(:where(.aosx, .aosx *)),
 :where(.page) .fe .fy:not(:where(.aosx, .aosx *)),
 :where(.page) .rinfo small {
-  font-size: var(--fs-13) !important;
+  font-size: var(--fs-13);
 }
 :where(.page) .plan.sig {
-  background: #fff !important;
+  background: #fff;
 }
 :where(.page) .plan.sig .sigclip::before {
   content: "";
@@ -2587,12 +2587,12 @@ html:not([lang="fr"]) :where(.page) .fr-only {
   background: rgba(32, 32, 32, 0.35);
 }
 :where(.page) #system {
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
+  padding-top: 0;
+  padding-bottom: 0;
 }
 :where(.page) .stack > .band.prob,
 :where(.page) .stack > .band.prob.under {
-  transition: none !important;
+  transition: none;
   will-change: transform, opacity, filter;
 }
 :where(.page) .end.endfx .eb:not(:where(.aosx, .aosx *)) {
@@ -2611,8 +2611,8 @@ html:not([lang="fr"]) :where(.page) .fr-only {
     filter 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 :where(.page) .end.endfx .scrib:not(:where(.aosx, .aosx *)) {
-  stroke-dashoffset: 1.1 !important;
-  animation: none !important;
+  stroke-dashoffset: 1.1;
+  animation: none;
   transition:
     stroke-dashoffset 0.9s cubic-bezier(0.6, 0, 0.2, 1),
     stroke 0.8s;
@@ -2659,17 +2659,17 @@ html.endblue :where(.page) .bluebg {
   opacity: 1;
 }
 html.blueon :where(.page) .abt .scrib {
-  stroke: #202020 !important;
+  stroke: #202020;
 }
 :where(.page) section.end:not(:where(.aosx, .aosx *)),
 :where(.page) section.end .h:not(:where(.aosx, .aosx *)) {
   transition: color 0.8s;
 }
 html.endblue :where(.page) section.end .h:not(:where(.aosx, .aosx *)) {
-  color: #fff !important;
+  color: #fff;
 }
 html.endblue :where(.page) section.end .scrib:not(:where(.aosx, .aosx *)) {
-  stroke: #202020 !important;
+  stroke: #202020;
 }
 :where(.page) section.end.endfx:not(:where(.aosx, .aosx *)) {
   min-height: 100vh;
@@ -2677,20 +2677,20 @@ html.endblue :where(.page) section.end .scrib:not(:where(.aosx, .aosx *)) {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding-top: clamp(110px, 14vh, 160px) !important;
-  padding-bottom: clamp(110px, 14vh, 160px) !important;
-  margin-top: 0 !important;
-  margin-bottom: 0 !important;
+  padding-top: clamp(110px, 14vh, 160px);
+  padding-bottom: clamp(110px, 14vh, 160px);
+  margin-top: 0;
+  margin-bottom: 0;
   box-sizing: border-box;
 }
 :where(.page) section.end.endfx > *:not(:where(.aosx, .aosx *)) {
   margin-top: 0;
 }
 :where(.page) section.end.endfx .h:not(:where(.aosx, .aosx *)) {
-  margin-top: 0 !important;
+  margin-top: 0;
 }
 :where(.page) section.end.endfx .row:not(:where(.aosx, .aosx *)) {
-  margin-top: clamp(56px, 8vh, 84px) !important;
+  margin-top: clamp(56px, 8vh, 84px);
 }
 html.endblue :where(.page) #home {
   color: #fff;
@@ -2967,10 +2967,10 @@ html.blueon :where(.page) .bluebg {
   line-height: 1.3;
 }
 :where(.page) .ctaddr {
-  font-family: var(--display) !important;
-  font-weight: 800 !important;
-  font-size: var(--fs-h4) !important;
-  line-height: 1 !important;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: var(--fs-h4);
+  line-height: 1;
   letter-spacing: -0.005em;
 }
 :where(.page) .ca {
@@ -3112,8 +3112,8 @@ html.blueon :where(.page) .bluebg {
   }
 }
 #system {
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
+  padding-top: 0;
+  padding-bottom: 0;
 }
 #system .aosx#aos {
   margin-top: 0 !important;
@@ -3124,7 +3124,7 @@ html.blueon :where(.page) .bluebg {
 }
 .stack > .band.prob,
 .stack > .band.prob.under {
-  transition: none !important;
+  transition: none;
   will-change: transform, opacity, filter;
 }
 .sg .sgsec {
@@ -3168,7 +3168,7 @@ html.blueon :where(.page) .bluebg {
 }
 .sgrow .abld,
 .sgrow .eb {
-  margin: 0 !important;
+  margin: 0;
 }
 .sgp2 {
   font-size: var(--fs-17);
@@ -3195,24 +3195,24 @@ html.blueon :where(.page) .bluebg {
   }
 }
 .page .hero {
-  justify-content: center !important;
+  justify-content: center;
   align-items: center;
-  gap: clamp(30px, 4.4vh, 48px) !important;
+  gap: clamp(30px, 4.4vh, 48px);
   text-align: center;
 }
 .page .hero .brandw {
   width: 100%;
 }
 .page .hbot {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  border-top: 0 !important;
-  padding: 0 !important;
-  gap: clamp(26px, 3.6vh, 38px) !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-top: 0;
+  padding: 0;
+  gap: clamp(26px, 3.6vh, 38px);
 }
 .page .hsub .hl {
-  margin: 0 auto !important;
+  margin: 0 auto;
 }
 .page .mani.manifx .mrow {
   border-top: 0;
@@ -3249,7 +3249,7 @@ html.blueon :where(.page) .bluebg {
 }
 .page .mani.manifx .mrow b {
   display: inline-block;
-  color: transparent !important;
+  color: transparent;
   -webkit-text-fill-color: transparent;
   background:
     linear-gradient(#202020, #202020) left/100% 100% no-repeat,
@@ -3266,7 +3266,7 @@ html.blueon :where(.page) .bluebg {
     background-size 0.8s cubic-bezier(0.65, 0, 0.35, 1);
 }
 .page .mani.manifx .mrow b span {
-  color: transparent !important;
+  color: transparent;
   -webkit-text-fill-color: transparent;
 }
 .page .mani.manifx.seen .mrow b {
@@ -3317,19 +3317,19 @@ html.blueon :where(.page) .bluebg {
   --d: 1.9s;
 }
 .page .bar::before {
-  transition: transform 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d) !important;
+  transition: transform 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d);
 }
 .page .bar .lb {
   transition:
     opacity 0.6s calc(var(--d) + 0.5s),
-    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--d) + 0.5s) !important;
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--d) + 0.5s);
 }
 .page .bar .lb,
 .page .bar:nth-of-type(n) .lb {
-  color: var(--ink) !important;
+  color: var(--ink);
 }
 .page .bar .lb em {
-  color: var(--ink-2) !important;
+  color: var(--ink-2);
 }
 .page .bar .dot {
   opacity: 0;
@@ -3348,20 +3348,20 @@ html.blueon :where(.page) .bluebg {
   opacity: 1;
 }
 .page .trend path {
-  transition: stroke-dashoffset 1.9s linear 0.5s !important;
-  stroke-width: 2.5 !important;
+  transition: stroke-dashoffset 1.9s linear 0.5s;
+  stroke-width: 2.5;
 }
 .page .bar:nth-of-type(1)::before {
-  border-radius: 10px 10px 0 0 !important;
+  border-radius: 10px 10px 0 0;
 }
 .page .bar:nth-of-type(2)::before {
-  border-radius: 34px 34px 6px 6px !important;
+  border-radius: 34px 34px 6px 6px;
 }
 .page .bar:nth-of-type(3)::before {
-  border-radius: 80px 80px 18px 18px !important;
+  border-radius: 80px 80px 18px 18px;
 }
 .page .bar:nth-of-type(4)::before {
-  border-radius: var(--r-pill) !important;
+  border-radius: var(--r-pill);
 }
 .page .decay .ax {
   left: 0 !important;
@@ -3372,7 +3372,7 @@ html.blueon :where(.page) .bluebg {
   align-items: center;
   gap: 14px;
   font: 400 18px/1 var(--text) !important;
-  color: var(--blue) !important;
+  color: var(--blue);
   z-index: 2;
   pointer-events: none;
 }
@@ -3385,7 +3385,7 @@ html.blueon :where(.page) .bluebg {
     90deg,
     var(--blue) 0 8px,
     transparent 8px 14px
-  ) !important;
+  );
   border-radius: 0;
 }
 @media (max-width: 760px) {
@@ -3545,13 +3545,13 @@ html.blueon :where(.page) .bluebg {
   white-space: nowrap;
 }
 .page .h2 .lgo {
-  margin: 0 0.22em 0 0.06em !important;
+  margin: 0 0.22em 0 0.06em;
 }
 .page .h2 .lgo img {
-  margin: 0 !important;
+  margin: 0;
 }
 .page .band.prob .h2 {
-  max-width: none !important;
+  max-width: none;
 }
 #system .aoscard .ysol2 {
   margin: 0 0 6px;
@@ -3563,18 +3563,18 @@ html.blueon :where(.page) .bluebg {
   color: var(--blue);
 }
 .page .cs-src {
-  background: #fff !important;
-  color: var(--ink) !important;
+  background: #fff;
+  color: var(--ink);
   overflow: hidden;
   isolation: isolate;
   box-shadow:
     0 0 0 1px rgba(32, 32, 32, 0.06),
-    0 30px 70px -30px rgba(40, 30, 240, 0.45) !important;
+    0 30px 70px -30px rgba(40, 30, 240, 0.45);
 }
 .page .cs-src::before {
-  inset: auto 0 0 0 !important;
-  height: 52% !important;
-  opacity: 1 !important;
+  inset: auto 0 0 0;
+  height: 52%;
+  opacity: 1;
   z-index: -1;
   background: linear-gradient(
     180deg,
@@ -3582,14 +3582,14 @@ html.blueon :where(.page) .bluebg {
     rgba(86, 79, 255, 0.18) 35%,
     rgba(86, 79, 255, 0.55) 70%,
     rgba(86, 79, 255, 0.85) 100%
-  ) !important;
-  border-radius: 0 !important;
+  );
+  border-radius: 0;
 }
 .page .cs-src {
   background-image:
     linear-gradient(rgba(32, 32, 32, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(32, 32, 32, 0.045) 1px, transparent 1px) !important;
-  background-size: 22px 22px !important;
+    linear-gradient(90deg, rgba(32, 32, 32, 0.045) 1px, transparent 1px);
+  background-size: 22px 22px;
 }
 .page .cs-logo {
   width: 100%;
@@ -3598,16 +3598,16 @@ html.blueon :where(.page) .bluebg {
   color: var(--ink);
 }
 .page .cs-srcs {
-  color: #fff !important;
-  opacity: 1 !important;
-  font-size: var(--fs-15) !important;
+  color: #fff;
+  opacity: 1;
+  font-size: var(--fs-15);
 }
 #moment .one {
   align-items: start !important;
 }
 #moment .one > .oh {
   grid-row: 1;
-  align-self: start !important;
+  align-self: start;
 }
 #moment .one .of .pr {
   display: flex !important;
@@ -3617,18 +3617,18 @@ html.blueon :where(.page) .bluebg {
   padding: 0 !important;
 }
 #moment .one .of .pr .d {
-  line-height: 0.8 !important;
+  line-height: 0.8;
   display: block;
 }
 #moment .one .oh h3 {
-  line-height: 0.8 !important;
+  line-height: 0.8;
   margin: 0 !important;
 }
 #moment .one .oh {
   align-items: flex-start !important;
 }
 .page .cs-src {
-  aspect-ratio: auto !important;
+  aspect-ratio: auto;
 }
 .page .cs-src .cs-logo {
   width: 100%;
@@ -3666,27 +3666,27 @@ html.darkon .page .band.prob .h2,
 html.darkon .page .band.prob .h2 span,
 html.darkon .page .band.prob .bar .lb,
 html.darkon .page .band.prob .bar:nth-of-type(n) .lb {
-  color: #f3f2ee !important;
+  color: #f3f2ee;
 }
 html.darkon .page .band.prob .bar .lb em {
-  color: rgba(243, 242, 238, 0.55) !important;
+  color: rgba(243, 242, 238, 0.55);
 }
 html.darkon .page .band.prob .eb,
 html.darkon .page .band.prob .decay .ax {
-  color: #8f89ff !important;
+  color: #8f89ff;
 }
 html.darkon .page .band.prob .decay .ax::before {
   background: repeating-linear-gradient(
     90deg,
     #8f89ff 0 8px,
     transparent 8px 14px
-  ) !important;
+  );
 }
 html.darkon .page .band.prob .decay .ax span {
-  background: transparent !important;
+  background: transparent;
 }
 html.darkon .page .band.prob .decay {
-  border-bottom-color: rgba(243, 242, 238, 0.8) !important;
+  border-bottom-color: rgba(243, 242, 238, 0.8);
 }
 html.darkon .page .band.prob .decay::before {
   background: repeating-linear-gradient(
@@ -3695,14 +3695,14 @@ html.darkon .page .band.prob .decay::before {
     transparent calc(25% - 1px),
     rgba(243, 242, 238, 0.1) calc(25% - 1px),
     rgba(243, 242, 238, 0.1) 25%
-  ) !important;
+  );
 }
 html.darkon .page .band.prob .trend path {
-  stroke: #8f89ff !important;
+  stroke: #8f89ff;
 }
 html.darkon .page .band.prob .dot {
-  background: #1b1b1d !important;
-  box-shadow: 0 0 0 2.5px #8f89ff !important;
+  background: #1b1b1d;
+  box-shadow: 0 0 0 2.5px #8f89ff;
 }
 #home,
 .invader {
@@ -3710,17 +3710,17 @@ html.darkon .page .band.prob .dot {
 }
 html.darkon #home,
 html.darkon .invader {
-  color: #f3f2ee !important;
+  color: #f3f2ee;
 }
 html.darkon #home svg path {
   fill: #f3f2ee;
 }
 html.darkon .burger i {
-  background: #f3f2ee !important;
+  background: #f3f2ee;
   transition: background 0.5s;
 }
 .page .cs-src {
-  justify-content: space-between !important;
+  justify-content: space-between;
 }
 .page .cs-prompt {
   position: relative;
@@ -3794,27 +3794,27 @@ html.darkon .burger i {
   stroke-linejoin: round;
 }
 .page .cstream .cs-stage {
-  margin-top: 0 !important;
+  margin-top: 0;
 }
 .page .cs-src {
-  width: clamp(300px, 30vw, 400px) !important;
-  height: clamp(300px, 30vw, 400px) !important;
-  padding: 30px 28px !important;
-  border-radius: var(--r-l) !important;
+  width: clamp(300px, 30vw, 400px);
+  height: clamp(300px, 30vw, 400px);
+  padding: 30px 28px;
+  border-radius: var(--r-l);
 }
 .page .cs-prompt {
   height: 52px;
   font-size: var(--fs-15);
 }
 .page .cs-belt {
-  left: clamp(330px, 33vw, 440px) !important;
+  left: clamp(330px, 33vw, 440px);
 }
 .page .cstream .cs-stage {
-  height: clamp(480px, 64vh, 620px) !important;
+  height: clamp(480px, 64vh, 620px);
 }
 @media (max-width: 760px) {
   .page .cs-src {
-    padding: 18px !important;
+    padding: 18px;
   }
 }
 #system .aoscard .ysol {
@@ -3823,7 +3823,7 @@ html.darkon .burger i {
 .page .cs-card .cs-m {
   box-shadow:
     0 0 0 1px rgba(32, 32, 32, 0.07),
-    0 22px 40px -22px rgba(40, 30, 240, 0.45) !important;
+    0 22px 40px -22px rgba(40, 30, 240, 0.45);
 }
 .page .cs-card .cs-f b {
   opacity: 0;
@@ -3876,7 +3876,7 @@ html.darkon .burger i {
   margin: 10px 0 0;
 }
 #moment .pr > .d {
-  display: flex !important;
+  display: flex;
   align-items: baseline;
 }
 #moment .pr s.was {
@@ -3942,7 +3942,7 @@ html.darkon .burger i {
   }
 }
 .page .cstream .cs-stage {
-  overflow: visible !important;
+  overflow: visible;
   clip-path: inset(-400px 0 -400px -400px);
 }
 .page .cs-src {
@@ -3950,7 +3950,7 @@ html.darkon .burger i {
   transition:
     translate 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
     scale 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
-    box-shadow 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+    box-shadow 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .page .cs-src:hover {
   translate: 0 calc(-50% - 5px);
@@ -4641,11 +4641,11 @@ html.darkon .burger i {
   .page .ev {
     grid-template-columns: 400px minmax(0, 460px) !important;
     justify-content: center;
-    column-gap: clamp(56px, 6vw, 96px) !important;
+    column-gap: clamp(56px, 6vw, 96px);
   }
   .page .ev-stage {
     order: 1;
-    justify-self: start !important;
+    justify-self: start;
   }
   .page .ev .ev-head {
     order: 2;
@@ -4667,7 +4667,7 @@ html.darkon .burger i {
   .page .ev .ev-head {
     margin-top: 0 !important;
     align-self: center;
-    margin-bottom: 0 !important;
+    margin-bottom: 0;
   }
 }
 .page .ev-prompt.ship {
@@ -4696,8 +4696,8 @@ html.darkon .burger i {
     transparent 30%,
     rgba(255, 255, 255, 0.55) 48%,
     transparent 66%
-  ) !important;
-  opacity: 1 !important;
+  );
+  opacity: 1;
   translate: -120% 0;
   animation: evshine 2.4s cubic-bezier(0.5, 0, 0.3, 1) 0.5s infinite;
 }
@@ -4731,18 +4731,18 @@ html.darkon .burger i {
   }
 }
 section#case {
-  display: none !important;
+  display: none;
 }
 .page .hero .hbot {
   align-self: stretch;
-  align-items: flex-start !important;
+  align-items: flex-start;
   text-align: left;
-  padding-left: 1.23% !important;
-  margin-top: clamp(4px, 0.8vw, 14px) !important;
-  gap: clamp(28px, 3.4vh, 40px) !important;
+  padding-left: 1.23%;
+  margin-top: clamp(4px, 0.8vw, 14px);
+  gap: clamp(28px, 3.4vh, 40px);
 }
 .page .hero .hsub .hl {
-  margin: 0 !important;
+  margin: 0;
   max-width: 34ch;
 }
 .page .hero .row {
@@ -4755,7 +4755,7 @@ section#case {
 }
 @media (max-width: 600px) {
   .page .hero .hbot {
-    margin-top: 40px !important;
+    margin-top: 40px;
   }
 }
 .page .hvals {
@@ -4780,7 +4780,7 @@ section#case {
   background: var(--blue, var(--blue));
 }
 .page .mani {
-  display: none !important;
+  display: none;
 }
 .page .folr .fo2:nth-child(2) {
   background:
@@ -5184,7 +5184,7 @@ section#case {
   transform-origin: 20% 0;
   box-shadow:
     0 0 0 1px rgba(32, 32, 32, 0.08),
-    0 40px 80px -30px rgba(32, 32, 32, 0.45) !important;
+    0 40px 80px -30px rgba(32, 32, 32, 0.45);
 }
 .hq-m .hq-briefs {
   left: 50px;
@@ -5528,7 +5528,7 @@ section#case {
   color: #fff !important;
   font: 500 17px/1 var(--text) !important;
   box-shadow: 0 14px 30px -14px rgba(32, 32, 32, 0.7);
-  cursor: default !important;
+  cursor: default;
 }
 .hq-ship::before {
   content: "";
@@ -6431,7 +6431,7 @@ html[lang="fr"] .hq-bar.hq-blank::before {
   border-radius: 50%;
   background: #fff;
   box-shadow: 0 0 0 1px rgba(32, 32, 32, 0.12);
-  font: 500 20px/1 var(--ui) !important;
+  font: 500 20px/1 var(--ui);
 }
 .hq-m .hq-cps {
   position: relative;
@@ -6529,27 +6529,27 @@ html[lang="fr"] .hq-bar.hq-blank::before {
 }
 html.hiwrec,
 html.hiwrec body {
-  overflow: hidden !important;
-  background: #fbfaf8 !important;
+  overflow: hidden;
+  background: #fbfaf8;
 }
 html.hiwrec body > *:not(.page),
 html.hiwrec .page > *:not(main),
 html.hiwrec main > *:not(#how),
 html.hiwrec #how > *:not(.hiw-box) {
-  display: none !important;
+  display: none;
 }
 html.hiwrec .page {
-  display: block !important;
+  display: block;
 }
 html.hiwrec #how {
-  position: fixed !important;
-  inset: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  max-width: none !important;
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  max-width: none;
   z-index: 99999;
-  opacity: 1 !important;
-  transform: none !important;
+  opacity: 1;
+  transform: none;
 }
 html.hiwrec .hiw-box {
   position: fixed;
