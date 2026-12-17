@@ -365,22 +365,6 @@ body.is-canvas .hud,
 body.is-canvas .hint {
   display: none;
 }
-.imm:not(:where(.page *:not(.aosx, .aosx *))) {
-  position: fixed;
-  inset: 0;
-  z-index: 10;
-  overflow-y: auto;
-  overflow-x: hidden;
-  display: none;
-  overscroll-behavior: contain;
-  scrollbar-width: none;
-}
-.imm:not(:where(.page *:not(.aosx, .aosx *)))::-webkit-scrollbar {
-  display: none;
-}
-body.is-imm .imm {
-  display: block;
-}
 body.is-imm .stage,
 body.is-imm .hud,
 body.is-imm .hint {
@@ -392,100 +376,6 @@ body.is-imm::before {
 body.is-imm::after {
   display: none;
 }
-.imm .chap:not(:where(.page *:not(.aosx, .aosx *))) {
-  position: relative;
-}
-.imm .over {
-  margin-top: -100vh;
-}
-.imm .pin:not(:where(.page *:not(.aosx, .aosx *))) {
-  position: sticky;
-  top: 0;
-  height: 100vh;
-  overflow: hidden;
-}
-.imm .dim:not(:where(.page *:not(.aosx, .aosx *))) {
-  position: absolute;
-  inset: 0;
-  background: var(--bg);
-  opacity: var(--d, 0);
-  pointer-events: none;
-  z-index: 6;
-}
-.imm .eb:not(:where(.page *:not(.aosx, .aosx *))) {
-  font-family: var(--display);
-  font-size: var(--fs-15);
-  letter-spacing: 0.32em;
-  text-transform: uppercase;
-  color: var(--lav);
-  font-weight: 800;
-  font-stretch: 62%;
-}
-.imm .tt {
-  font-family: var(--display);
-  text-transform: uppercase;
-  color: #fff;
-  line-height: 0.92;
-  font-weight: 800;
-  font-stretch: 62%;
-}
-.imm .chead {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 15vh;
-  text-align: center;
-  z-index: 3;
-  opacity: var(--t, 1);
-  pointer-events: none;
-}
-.imm .chead .tt {
-  font-size: var(--fs-h1);
-  letter-spacing: calc(0.04em + (1 - var(--t, 1)) * 0.35em);
-  margin-top: 12px;
-  position: relative;
-  display: inline-block;
-}
-.imm .chead svg {
-  position: absolute;
-  left: -3%;
-  bottom: -20%;
-  width: 106%;
-  height: 30%;
-  overflow: visible;
-}
-.imm .chead .scrib {
-  stroke-width: 4;
-  stroke-dashoffset: calc(1.1 - 1.1 * var(--t, 0));
-}
-.imm .play:not(:where(.page *:not(.aosx, .aosx *))) {
-  position: absolute;
-  left: 50%;
-  top: 54%;
-  width: 104px;
-  height: 104px;
-  margin: -52px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.92);
-  color: var(--ink);
-  display: grid;
-  place-items: center;
-  z-index: 3;
-  font-family: var(--display);
-  font-size: var(--fs-13);
-  letter-spacing: 0.24em;
-  padding-left: 0.24em;
-  opacity: var(--t, 1);
-  transform: scale(calc(0.7 + var(--t, 1) * 0.3));
-  transition: box-shadow 0.3s;
-  font-weight: 800;
-  font-stretch: 62%;
-}
-.imm .play:hover:not(:where(.page *:not(.aosx, .aosx *))) {
-  box-shadow:
-    0 0 0 14px rgba(255, 255, 255, 0.12),
-    0 0 60px rgba(86, 79, 255, 0.6);
-}
 .sr:not(:where(.page *:not(.aosx, .aosx *))) {
   position: absolute;
   width: 1px;
@@ -493,44 +383,6 @@ body.is-imm::after {
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
-}
-.imm .lab:not(:where(.page *:not(.aosx, .aosx *))) {
-  z-index: 8;
-  background: var(--bg);
-  min-height: 100vh;
-  padding: 22vh 6vw 20vh;
-  border-radius: calc((1 - var(--e, 1)) * 30px) calc((1 - var(--e, 1)) * 30px) 0
-    0;
-  background: linear-gradient(180deg, #0a0918 0%, #110e33 60%, #0a0918 100%);
-}
-.imm .lab .head:not(:where(.page *:not(.aosx, .aosx *))) {
-  text-align: center;
-  margin-bottom: 9vh;
-}
-.imm .lab .head .tt {
-  font-size: var(--fs-h1);
-  letter-spacing: 0.06em;
-  margin-top: 12px;
-}
-.imm .lab .head p:not(:where(.page *:not(.aosx, .aosx *))) {
-  font-size: var(--fs-20);
-  color: rgba(255, 255, 255, 0.7);
-  margin-top: 18px;
-}
-.imm .cards:not(:where(.page *:not(.aosx, .aosx *))) {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-  max-width: 1260px;
-  margin: 0 auto;
-}
-.imm .about:not(:where(.page *:not(.aosx, .aosx *))) {
-  z-index: 9;
-}
-@media (max-width: 760px) {
-  .imm .cards:not(:where(.page *:not(.aosx, .aosx *))) {
-    grid-template-columns: 1fr;
-  }
 }
 .cv {
   position: fixed;
@@ -1832,14 +1684,6 @@ body.is-canvas .tools {
   margin-top: 28px;
   max-width: 19em;
 }
-.menu .links {
-  position: absolute;
-  left: 40px;
-  bottom: 30px;
-  display: flex;
-  gap: 18px;
-  font-size: var(--fs-17);
-}
 .veil {
   position: fixed;
   inset: 0;
@@ -2459,54 +2303,9 @@ body:not(.is-canvas) .modes {
   height: 20px;
   fill: currentColor;
 }
-.rplay {
-  width: 46px;
-  height: 46px;
-  background: var(--ink);
-  color: #f0f0f0;
-}
-.rplay .pa {
-  display: none;
-}
-body.radio-on .rplay .pl {
-  display: none;
-}
-body.radio-on .rplay .pa {
-  display: inline;
-}
-.rnext {
-  width: 38px;
-  height: 38px;
-  color: var(--ink);
-}
-.rnext:hover {
-  background: rgba(32, 32, 32, 0.07);
-}
 .radio button:disabled {
   opacity: 0.35;
   cursor: default;
-}
-.rinfo {
-  flex: 1;
-  min-width: 0;
-}
-.rinfo small {
-  display: block;
-  font-family: var(--display);
-  font-weight: 800;
-  font-stretch: 62%;
-  font-size: var(--fs-13);
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--blue);
-}
-.rinfo b {
-  display: block;
-  font-weight: 400;
-  font-size: var(--fs-17);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 .rmute {
   position: absolute;
@@ -3975,10 +3774,6 @@ body::after {
 .aosx .tlogo.sp {
   height: 17px;
 }
-.aosx .tlogo.spf {
-  height: 25px;
-  filter: brightness(0);
-}
 .aosx .tlogo.so {
   height: 19px;
 }
@@ -5130,27 +4925,6 @@ body::after {
 .ft .fe .fc:not(:where(.page *:not(.aosx, .aosx *))) {
   border-radius: var(--r-pill);
 }
-.ft h3.hlg:not(:where(.page *:not(.aosx, .aosx *))) {
-  margin: 18px 0 12px;
-  line-height: 0;
-}
-.frame .fb .ft h3.hlg img {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  aspect-ratio: auto;
-  object-fit: contain;
-  height: 34px;
-}
-.frame .fb .ft h3.hlg-atelier img {
-  height: 40px;
-}
-.frame .fb .ft h3.hlg-sportgen img {
-  height: 28px;
-}
-.frame .fb .ft h3.hlg-sorare img {
-  height: 34px;
-}
 .ft p:not(:where(.page *:not(.aosx, .aosx *))) {
   font-size: var(--fs-15);
   line-height: 1.5;
@@ -5443,12 +5217,6 @@ body.is-list .list {
   stroke-linejoin: round;
   transition: stroke 0.3s;
 }
-.svc-all .svi {
-  background: var(--blue);
-}
-.svc-all .svi svg {
-  stroke: #fff;
-}
 .svc:hover {
   transform: translateY(-3px);
   box-shadow:
@@ -5573,9 +5341,6 @@ html:not(.cornin) #invader {
     rgba(86, 79, 255, 0.82) 84%,
     var(--blue) 100%
   );
-}
-.menu .links a {
-  color: #fff;
 }
 .bluebg:not(:where(.page *:not(.aosx, .aosx *))) {
   z-index: 11;

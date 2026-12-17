@@ -1,0 +1,145 @@
+site .imm:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm:not(:where(.page *:not(.aosx, .aosx *)))::-webkit-scrollbar
+site body.is-imm .imm
+site .imm .chap:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .over
+site .imm .pin:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .dim:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .eb:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .tt
+site .imm .chead
+site .imm .chead .tt
+site .imm .chead svg
+site .imm .chead .scrib
+site .imm .play:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .play:hover:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .lab:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .lab .head:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .lab .head .tt
+site .imm .lab .head p:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .cards:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .about:not(:where(.page *:not(.aosx, .aosx *)))
+site .imm .cards:not(:where(.page *:not(.aosx, .aosx *)))
+site .menu .links
+site .rplay
+site .rplay .pa
+site body.radio-on .rplay .pl
+site body.radio-on .rplay .pa
+site .rnext
+site .rnext:hover
+site .rinfo
+site .rinfo small
+site .rinfo b
+site .aosx .tlogo.spf
+site .ft h3.hlg:not(:where(.page *:not(.aosx, .aosx *)))
+site .frame .fb .ft h3.hlg img
+site .frame .fb .ft h3.hlg-atelier img
+site .frame .fb .ft h3.hlg-sportgen img
+site .frame .fb .ft h3.hlg-sorare img
+site .svc-all .svi
+site .svc-all .svi svg
+site .menu .links a
+content :where(.page) .grid4
+content :where(.page) .grid4 .tile
+content :where(.page) .grid4 .tile b
+content :where(.page) .grid4
+content :where(.page) .grid4 .tile
+content :where(.page) .lgo img
+content html[lang="fr"] :where(.page) .en-only, html:not([lang="fr"]) :where(.page) .fr-only
+content :where(.page) .one .osub
+content :where(.page) .one.dk .osub
+content :where(.page) .grid6
+content :where(.page) .plan li .clw
+content :where(.page) .grid6
+content :where(.page) .menu .links a
+content :where(.page) .svc-all .svi:not(:where(.aosx, .aosx *))
+content :where(.page) .svc-all .svi svg:not(:where(.aosx, .aosx *))
+content .page .h2 .lgo
+content .page .h2 .lgo img
+content .page .ev .ev-sub
+content .page .ev .ev-sub
+content .page .hvals
+content .page .ev .hvals
+content .page .hvals i
+system #skill .skok
+system #skill .skok svg
+system #skill .skok path
+system #skill .sk.skon .skok
+system #skill .sk.skon .skok path
+system #skill .skok
+system #skill .skok path
+system html.src #skill .skok
+system #skill .sk:not([open]) .skok, #skill .sk.closing .skok
+system #skill .skok
+system #skill .sk .skok
+system .mus .eq
+system .mus .eq i
+system .mus .eq i:nth-child(2)
+system .mus .eq i:nth-child(3)
+system .mus .eq i:nth-child(4)
+system .mus.on .eq
+system .mus-l
+system .mus-l b
+system .mus-l i
+system .mus .mus-n
+system .mus .mus-n svg
+system .mus.on:hover .mus-l, .mus.on:hover .mus-n
+system .mus .mus-n:hover
+system .mus.on.show .mus-l, .mus.on.show .mus-n
+system .mus-l
+system .mus .mus-n
+system .mus.on .mus-n
+system html.evblue #evolve .ev-head .ev-sub
+system #evolve .ec-dots
+system #evolve .ec-dots i
+system #evolve .ec-h, #evolve .ec-r
+system #evolve .ec-h span
+system #evolve .ec-h span::before
+system .ec1
+system .ec2
+system .ec3
+system .ec4
+system #evolve .ecm
+system #evolve .ecm i
+system #evolve .ec-r.r4 .ecm
+system #evolve .ev-cons.live .ec-r:not(.r4) .ecm i
+system #evolve .ev-cons.live .ecm .m2
+system #evolve .ev-cons.live .ecm .m3
+system #evolve .ev-cons.live .r2 .ecm .m1
+system #evolve .ev-cons.live .r2 .ecm .m2
+system #evolve .ev-cons.live .r2 .ecm .m3
+system #evolve .ev-cons.live .r3 .ecm .m1
+system #evolve .ev-cons.live .r3 .ecm .m2
+system #evolve .ev-cons.live .r3 .ecm .m3
+system .ec-cur
+system #evolve .ev-cons.live .ec-cur
+system #evolve .ec-h span:last-child
+system #evolve .ecm
+system .hw-arr
+system .hw-arr svg
+system .hw-t .hw-arr .scrib
+system .hw-t .hw-arr .scrib
+system .seemore
+system .seemore svg
+system html.cvs.cornin:not(.pg):not(.src):not(.mscr) body.is-canvas.attop .seemore
+system html:has(.viewer.on) .seemore, html:has(#game.on) .seemore, html:has(#menu.on) .seemore
+system .seemore
+system .page .sk3ms
+system .page .sk3msh
+system .page .sk3msn
+system .page .sk3mss
+system .page .sk3msh .sk3ob
+system .page .sk3mL
+system .page .sk3mL li
+system .page .sk3mi
+system .page .sk3mL b
+system .page .sk3mL span
+system .page .sk3mL
+system .page #skill .h2 .lgo.en-only
+system .page .sk3lead
+system .page .sk3lead + .sk3s
+system .page .sk3lead b
+system .aoscard.mfb .aosfor
+system .aoscard.mfb .aoscta
+system .aoscard.mfb .sysl
+system .page .sk3i.sk3ig

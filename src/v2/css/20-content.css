@@ -505,23 +505,6 @@
     padding-left: 12px;
   }
 }
-:where(.page) .grid4 {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  margin-top: clamp(36px, 6vh, 64px);
-}
-:where(.page) .grid4 .tile {
-  min-height: clamp(200px, 30vh, 320px);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 30px 28px;
-}
-:where(.page) .grid4 .tile b {
-  margin: 0;
-  font-size: var(--fs-h4);
-}
 :where(.page) .tl:not(:where(.aosx, .aosx *)) {
   list-style: none;
   padding: 0;
@@ -558,9 +541,6 @@
   opacity: 1;
 }
 @media (max-width: 900px) {
-  :where(.page) .grid4 {
-    grid-template-columns: 1fr 1fr;
-  }
   :where(.page) .tl:not(:where(.aosx, .aosx *)) {
     grid-template-columns: 1fr;
   }
@@ -575,25 +555,12 @@
   :where(.page) .mrow > span {
     text-align: left;
   }
-  :where(.page) .grid4 .tile {
-    min-height: 180px;
-    padding: 22px 20px;
-  }
   :where(.page) .bar .lb {
     white-space: normal;
   }
   :where(.page) .full {
     min-height: auto;
   }
-}
-:where(.page) .lgo img {
-  height: 0.74em;
-  width: auto;
-  vertical-align: -0.04em;
-}
-html[lang="fr"] :where(.page) .en-only,
-html:not([lang="fr"]) :where(.page) .fr-only {
-  display: none;
 }
 :where(.page) .can {
   margin: clamp(32px, 5vh, 56px) 0 0;
@@ -1255,14 +1222,6 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 :where(.page) .one.dk p {
   color: rgba(240, 240, 240, 0.82);
 }
-:where(.page) .one .osub {
-  margin-top: 6px;
-  font-size: var(--fs-15);
-  color: var(--dim);
-}
-:where(.page) .one.dk .osub {
-  color: rgba(240, 240, 240, 0.55);
-}
 :where(.page) .of {
   display: flex;
   align-items: center;
@@ -1542,12 +1501,6 @@ html:not([lang="fr"]) :where(.page) .fr-only {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-:where(.page) .grid6 {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-  margin-top: 48px;
-}
 :where(.page) .tile:not(:where(.aosx, .aosx *)) {
   background: rgba(255, 255, 255, 0.82);
   border-radius: var(--r-m);
@@ -1731,13 +1684,6 @@ html:not([lang="fr"]) :where(.page) .fr-only {
 }
 :where(.page) .plan li {
   position: relative;
-}
-:where(.page) .plan li .clw {
-  display: inline-block;
-  height: 15px;
-  width: auto;
-  margin: 0 2px;
-  vertical-align: -2px;
 }
 :where(.page) .plan li.inc {
   color: var(--blue);
@@ -2131,10 +2077,6 @@ html:not([lang="fr"]) :where(.page) .fr-only {
   :where(.page) .after:not(:where(.aosx, .aosx *)) {
     grid-template-columns: 1fr;
   }
-  :where(.page) .grid6 {
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-  }
   :where(.page) .tile:not(:where(.aosx, .aosx *)) {
     padding: 20px 18px 22px;
   }
@@ -2224,9 +2166,6 @@ html:not([lang="fr"]) :where(.page) .fr-only {
     rgba(86, 79, 255, 0.82) 84%,
     var(--blue) 100%
   );
-}
-:where(.page) .menu .links a {
-  color: #fff;
 }
 :where(.page) .menu nav > :nth-child(3) {
   translate: 0 -3px;
@@ -2763,12 +2702,6 @@ html.blueon :where(.page) .bluebg {
   stroke-linecap: round;
   stroke-linejoin: round;
   transition: stroke 0.3s;
-}
-:where(.page) .svc-all .svi:not(:where(.aosx, .aosx *)) {
-  background: var(--blue);
-}
-:where(.page) .svc-all .svi svg:not(:where(.aosx, .aosx *)) {
-  stroke: #fff;
 }
 :where(.page) .svc:hover:not(:where(.aosx, .aosx *)) {
   transform: translateY(-3px);
@@ -3544,12 +3477,6 @@ html.blueon :where(.page) .bluebg {
   color: var(--blue);
   white-space: nowrap;
 }
-.page .h2 .lgo {
-  margin: 0 0.22em 0 0.06em;
-}
-.page .h2 .lgo img {
-  margin: 0;
-}
 .page .band.prob .h2 {
   max-width: none;
 }
@@ -3978,13 +3905,6 @@ html.darkon .burger i {
 .page .ev .ev-head {
   max-width: 760px;
   margin: 0 auto;
-}
-.page .ev .ev-sub {
-  margin: 18px auto 0;
-  max-width: 34ch;
-  font-size: var(--fs-24);
-  line-height: 1.4;
-  color: var(--ink-2);
 }
 .page .ev-stage {
   position: relative;
@@ -4469,10 +4389,6 @@ html.darkon .burger i {
     margin: 0;
     max-width: 560px;
   }
-  .page .ev .ev-sub {
-    margin-left: 0;
-    margin-right: 0;
-  }
   .page .ev-stage {
     margin: 0;
     width: 400px;
@@ -4757,27 +4673,6 @@ section#case {
   .page .hero .hbot {
     margin-top: 40px;
   }
-}
-.page .hvals {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin: 26px 0 0;
-  font-size: var(--fs-24);
-  line-height: 1;
-  letter-spacing: 0.01em;
-  color: var(--ink);
-}
-@media (max-width: 900px) {
-  .page .ev .hvals {
-    justify-content: center;
-  }
-}
-.page .hvals i {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--blue, var(--blue));
 }
 .page .mani {
   display: none;

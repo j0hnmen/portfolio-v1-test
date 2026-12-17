@@ -1,6 +1,6 @@
 // Recalage automatique du CSS hérité (legacy/*.p.css) sur les tokens -> css/10..30-*.css
 // Couleurs de texte, tailles de texte < 28 px, rayons. Les titres, la grille et les sections sont dans css/40-socle.css.
-import fs from 'fs'; import postcss from 'postcss';
+import fs from 'fs'; import postcss from 'postcss'; import { isDead } from './dead.mjs';
 const src = { 'site': '10-site', 'content': '20-content', 'system': '30-system' };
 const hex2rgb = h => { h = h.slice(1); if (h.length === 3) h = [...h].map(c => c + c).join(''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)); };
 const lum = ([r, g, b]) => (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
@@ -30,7 +30,7 @@ function snapR(px) { if (px === 0) return null; if (px <= 5) return 'var(--r-xs)
 const KEEP = new Set(fs.existsSync('tools/keep-important.json') ? JSON.parse(fs.readFileSync('tools/keep-important.json', 'utf8')) : []);
 const STRIP = process.env.STRIP !== '0';
 const STATE = /:(hover|focus|focus-visible|focus-within|active|checked|target|disabled)|\.(on|open|opened|active|show|hide|hidden|playing|dragging|sel|cur|expanded|visible|pinned|is-[\w-]+|has-[\w-]+)\b|html\.(touch|src|rm)/;
-const manifest = []; let curFile = '';
+const manifest = []; const dead = []; let curFile = '';
 const plugin = () => ({ postcssPlugin: 'snap', Declaration(d) {
   if (d.important) {
     const id = curFile + ':' + manifest.length;
@@ -77,8 +77,16 @@ plugin.postcss = true;
 for (const [k, out] of Object.entries(src)) {
   curFile = k;
   const css = fs.readFileSync(`legacy/${k}.p.css`, 'utf8');
-  const res = postcss([plugin]).process(css, { from: undefined }).css;
+  const ast = postcss([plugin]).process(css, { from: undefined }).root;
+  // Règles mortes : chaque sélecteur cite une classe/id qui n'existe nulle part dans le HTML ou le JS (tools/dead.mjs)
+  if (process.env.DEAD !== '0') ast.walkRules(r => {
+    if (r.parent.type === 'atrule' && /keyframes/.test(r.parent.name)) return;
+    if (isDead(r.selector)) { dead.push(k + ' ' + r.selector.replace(/\s+/g, ' ')); r.remove(); bump('règle morte retirée'); }
+  });
+  ast.walkAtRules(a => { if (a.nodes && !a.nodes.length) a.remove(); });
+  const res = ast.toString();
   fs.writeFileSync(`css/${out}.css`, `/* Généré par tools/codemod.mjs depuis legacy/${k}.p.css — ne pas éditer à la main. */\n` + res);
 }
 fs.writeFileSync('tools/important-manifest.json', JSON.stringify(manifest));
+fs.writeFileSync('tools/dead-manifest.txt', dead.join('\n') + '\n');
 console.log(Object.entries(stats).sort((a, b) => b[1] - a[1]).map(([k, v]) => v + ' ' + k).join('\n'));
