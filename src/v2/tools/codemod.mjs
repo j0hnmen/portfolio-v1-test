@@ -30,6 +30,17 @@ function snapR(px) { if (px === 0) return null; if (px <= 5) return 'var(--r-xs)
 const KEEP = new Set(fs.existsSync('tools/keep-important.json') ? JSON.parse(fs.readFileSync('tools/keep-important.json', 'utf8')) : []);
 const STRIP = process.env.STRIP !== '0';
 const STATE = /:(hover|focus|focus-visible|focus-within|active|checked|target|disabled)|\.(on|open|opened|active|show|hide|hidden|playing|dragging|sel|cur|expanded|visible|pinned|is-[\w-]+|has-[\w-]+)\b|html\.(touch|src|rm)/;
+const norm = x => x.replace(/\s+/g, '').replace(/'/g, '"').toLowerCase();
+const OWNED = new Set((fs.existsSync('tools/owned.json') ? JSON.parse(fs.readFileSync('tools/owned.json', 'utf8')) : []).map(([m, s, p]) => norm(m) + '|' + norm(s) + '|' + p));
+const SIDES = ['top', 'right', 'bottom', 'left'];
+function longhands(p) {
+  if (p === 'padding' || p === 'margin') return SIDES.map(x => p + '-' + x);
+  if (p === 'padding-inline' || p === 'margin-inline') return [p.split('-')[0] + '-left', p.split('-')[0] + '-right'];
+  if (p === 'padding-block' || p === 'margin-block') return [p.split('-')[0] + '-top', p.split('-')[0] + '-bottom'];
+  if (p === 'border-radius') return ['border-top-left-radius', 'border-top-right-radius', 'border-bottom-right-radius', 'border-bottom-left-radius'];
+  if (p === 'font' || p.startsWith('--')) return null;
+  return [p];
+}
 const manifest = []; const dead = []; let curFile = '';
 const plugin = () => ({ postcssPlugin: 'snap', Declaration(d) {
   if (d.important) {
@@ -79,10 +90,19 @@ for (const [k, out] of Object.entries(src)) {
   const css = fs.readFileSync(`legacy/${k}.p.css`, 'utf8');
   const ast = postcss([plugin]).process(css, { from: undefined }).root;
   // Règles mortes : chaque sélecteur cite une classe/id qui n'existe nulle part dans le HTML ou le JS (tools/dead.mjs)
+  // Déclarations héritées dont le socle possède la propriété sur tous les éléments touchés (tools/owners.py)
+  if (process.env.OWNED !== '0') ast.walkDecls(d => {
+    const r = d.parent; if (r.type !== 'rule') return;
+    let media = ''; for (let n = r.parent; n && n.type !== 'root'; n = n.parent) if (n.type === 'atrule' && /media|supports/.test(n.name)) media = '@' + n.params + media;
+    const key = norm(media) + '|' + norm(r.selector) + '|';
+    const lh = longhands(d.prop);
+    if (lh && lh.every(l => OWNED.has(key + l))) { d.remove(); bump('déclaration rendue au socle'); }
+  });
   if (process.env.DEAD !== '0') ast.walkRules(r => {
     if (r.parent.type === 'atrule' && /keyframes/.test(r.parent.name)) return;
     if (isDead(r.selector)) { dead.push(k + ' ' + r.selector.replace(/\s+/g, ' ')); r.remove(); bump('règle morte retirée'); }
   });
+  ast.walkRules(r => { if (!r.nodes.length) r.remove(); });
   ast.walkAtRules(a => { if (a.nodes && !a.nodes.length) a.remove(); });
   const res = ast.toString();
   fs.writeFileSync(`css/${out}.css`, `/* Généré par tools/codemod.mjs depuis legacy/${k}.p.css — ne pas éditer à la main. */\n` + res);

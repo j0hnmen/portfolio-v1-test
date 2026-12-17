@@ -1,0 +1,1692 @@
+[
+[
+"",
+".top:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-right"
+],
+[
+"",
+".top:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-left"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-left-radius"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-right-radius"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-right-radius"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-left-radius"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-top"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-right"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-bottom"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-left"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"font-size"
+],
+[
+"",
+".pill:not(:where(.page :not(.aosx, .aosx *)))",
+"align-items"
+],
+[
+"",
+".viewer .nav",
+"width"
+],
+[
+"",
+".viewer .nav",
+"height"
+],
+[
+"",
+".viewer .nav",
+"border-top-left-radius"
+],
+[
+"",
+".viewer .nav",
+"border-top-right-radius"
+],
+[
+"",
+".viewer .nav",
+"border-bottom-right-radius"
+],
+[
+"",
+".viewer .nav",
+"border-bottom-left-radius"
+],
+[
+"",
+".menu p",
+"font-size"
+],
+[
+"",
+".menu p",
+"line-height"
+],
+[
+"",
+".pres:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-right"
+],
+[
+"",
+".pres:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-left"
+],
+[
+"",
+".pres h2:not(:where(.page :not(.aosx, .aosx *)))",
+"font-size"
+],
+[
+"",
+".pres h2:not(:where(.page :not(.aosx, .aosx *)))",
+"line-height"
+],
+[
+"@(max-width: 760px)",
+".top:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-right"
+],
+[
+"@(max-width: 760px)",
+".top:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-left"
+],
+[
+"",
+".menu nav a.mk",
+"font-size"
+],
+[
+"",
+".menu nav a.mk",
+"line-height"
+],
+[
+"@(max-width: 760px)",
+".menu nav a.mk",
+"font-size"
+],
+[
+"",
+".aosx .d:not(:where(.page :not(.aosx, .aosx *)))",
+"line-height"
+],
+[
+"",
+".aosx .eb:not(:where(.page :not(.aosx, .aosx *)))",
+"font-size"
+],
+[
+"",
+".aosx .eb:not(:where(.page :not(.aosx, .aosx *)))",
+"line-height"
+],
+[
+"",
+".aosx .eb:not(:where(.page :not(.aosx, .aosx *)))",
+"color"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"align-items"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-left-radius"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-right-radius"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-right-radius"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-left-radius"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-top"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-right"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-bottom"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-left"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"font-size"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"line-height"
+],
+[
+"",
+".aosx .pill:not(:where(.page :not(.aosx, .aosx *)))",
+"font-family"
+],
+[
+"",
+".aosx .fct",
+"font-size"
+],
+[
+"",
+".aosx .fct",
+"line-height"
+],
+[
+"",
+".aosx .h2:not(:where(.page :not(.aosx, .aosx *)))",
+"font-size"
+],
+[
+"",
+".aosx .h2:not(:where(.page :not(.aosx, .aosx *)))",
+"letter-spacing"
+],
+[
+"",
+".aosx .h2:not(:where(.page :not(.aosx, .aosx *)))",
+"line-height"
+],
+[
+"",
+".aosx .end .h:not(:where(.page :not(.aosx, .aosx *)))",
+"font-size"
+],
+[
+"",
+".aosx .end .h:not(:where(.page :not(.aosx, .aosx *)))",
+"line-height"
+],
+[
+"",
+".aossub",
+"font-size"
+],
+[
+"",
+".aossub",
+"line-height"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"align-items"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-left-radius"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-right-radius"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-right-radius"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-left-radius"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-top"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-right"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-bottom"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-left"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"font-size"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"line-height"
+],
+[
+"",
+".aoscta:not(:where(.page :not(.aosx, .aosx *)))",
+"font-family"
+],
+[
+"",
+".abt .abth",
+"font-size"
+],
+[
+"",
+".abt .abth",
+"line-height"
+],
+[
+"",
+".abt .abth",
+"letter-spacing"
+],
+[
+"",
+".abtlead",
+"font-size"
+],
+[
+"",
+".abtlead",
+"line-height"
+],
+[
+"",
+".abtb",
+"align-items"
+],
+[
+"",
+".abtb",
+"border-top-left-radius"
+],
+[
+"",
+".abtb",
+"border-top-right-radius"
+],
+[
+"",
+".abtb",
+"border-bottom-right-radius"
+],
+[
+"",
+".abtb",
+"border-bottom-left-radius"
+],
+[
+"",
+".abtb",
+"padding-top"
+],
+[
+"",
+".abtb",
+"padding-right"
+],
+[
+"",
+".abtb",
+"padding-bottom"
+],
+[
+"",
+".abtb",
+"padding-left"
+],
+[
+"",
+".abtb",
+"font-size"
+],
+[
+"",
+".abtb",
+"line-height"
+],
+[
+"",
+".abtb",
+"font-family"
+],
+[
+"@(max-width: 760px)",
+".abtb",
+"padding-top"
+],
+[
+"@(max-width: 760px)",
+".abtb",
+"padding-right"
+],
+[
+"@(max-width: 760px)",
+".abtb",
+"padding-bottom"
+],
+[
+"@(max-width: 760px)",
+".abtb",
+"padding-left"
+],
+[
+"@(max-width: 760px)",
+".abtb",
+"font-size"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"font-weight"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"font-size"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"line-height"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"font-family"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-left-radius"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-right-radius"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-right-radius"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-left-radius"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-top"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-right"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-bottom"
+],
+[
+"",
+".vbook:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-left"
+],
+[
+"",
+".whead .eb",
+"font-size"
+],
+[
+"",
+".whead .eb",
+"color"
+],
+[
+"",
+".case .x",
+"font-weight"
+],
+[
+"",
+".case .x",
+"font-size"
+],
+[
+"",
+".case .x",
+"line-height"
+],
+[
+"",
+".case .x",
+"font-family"
+],
+[
+"",
+".case .x",
+"padding-top"
+],
+[
+"",
+".case .x",
+"padding-right"
+],
+[
+"",
+".case .x",
+"padding-bottom"
+],
+[
+"",
+".case .x",
+"padding-left"
+],
+[
+"",
+".case .x",
+"border-top-left-radius"
+],
+[
+"",
+".case .x",
+"border-top-right-radius"
+],
+[
+"",
+".case .x",
+"border-bottom-right-radius"
+],
+[
+"",
+".case .x",
+"border-bottom-left-radius"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"font-weight"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"font-size"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"line-height"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"font-family"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-top"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-right"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-bottom"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-left"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-left-radius"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"border-top-right-radius"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-right-radius"
+],
+[
+"",
+".viewer .x:not(:where(.page :not(.aosx, .aosx *)))",
+"border-bottom-left-radius"
+],
+[
+"",
+".cv .subtxt",
+"font-size"
+],
+[
+"",
+".abt section:not(:where(.page :not(.aosx, .aosx *)))",
+"padding-top"
+],
+[
+"",
+".fsub",
+"font-size"
+],
+[
+"",
+".fsub",
+"color"
+],
+[
+"",
+".fsub",
+"line-height"
+],
+[
+"",
+":where(.page) .eb:not(:where(.aosx, .aosx *))",
+"font-size"
+],
+[
+"",
+":where(.page) .eb:not(:where(.aosx, .aosx *))",
+"line-height"
+],
+[
+"",
+":where(.page) .eb:not(:where(.aosx, .aosx *))",
+"color"
+],
+[
+"",
+":where(.page) section:not(:where(.aosx, .aosx *))",
+"padding-top"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"align-items"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"border-top-left-radius"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"border-top-right-radius"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"border-bottom-right-radius"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"border-bottom-left-radius"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"padding-top"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"padding-right"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"padding-bottom"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"padding-left"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"font-size"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"line-height"
+],
+[
+"",
+":where(.page) .pill:not(:where(.aosx, .aosx *))",
+"font-family"
+],
+[
+"",
+":where(.page) .hsub .hl",
+"font-size"
+],
+[
+"",
+":where(.page) .hsub .hl",
+"line-height"
+],
+[
+"",
+":where(.page) .band",
+"padding-top"
+],
+[
+"",
+":where(.page) .band",
+"margin-top"
+],
+[
+"",
+":where(.page) #system",
+"margin-top"
+],
+[
+"@(min-width: 901px)",
+":where(.page) #system",
+"margin-top"
+],
+[
+"",
+":where(.page) .oh h3",
+"font-size"
+],
+[
+"",
+":where(.page) .oh h3",
+"line-height"
+],
+[
+"",
+":where(.page) .of .pill",
+"padding-top"
+],
+[
+"",
+":where(.page) .of .pill",
+"padding-right"
+],
+[
+"",
+":where(.page) .of .pill",
+"padding-bottom"
+],
+[
+"",
+":where(.page) .of .pill",
+"padding-left"
+],
+[
+"",
+":where(.page) .of .pill",
+"font-size"
+],
+[
+"",
+":where(.page) .h2:not(:where(.aosx, .aosx *))",
+"letter-spacing"
+],
+[
+"",
+":where(.page) .plan .price",
+"font-size"
+],
+[
+"",
+":where(.page) .plan .price",
+"line-height"
+],
+[
+"",
+":where(.page) .plan .pill",
+"padding-top"
+],
+[
+"",
+":where(.page) .plan .pill",
+"padding-right"
+],
+[
+"",
+":where(.page) .plan .pill",
+"padding-bottom"
+],
+[
+"",
+":where(.page) .plan .pill",
+"padding-left"
+],
+[
+"",
+":where(.page) .plan .pill",
+"font-size"
+],
+[
+"",
+":where(.page) .plan .pill",
+"line-height"
+],
+[
+"",
+":where(.page) #moment",
+"padding-top"
+],
+[
+"",
+":where(.page) .hero:not(:where(.aosx, .aosx *))",
+"padding-top"
+],
+[
+"",
+":where(.page) .h2:not(:where(.aosx, .aosx *))",
+"font-size"
+],
+[
+"",
+":where(.page) .h2:not(:where(.aosx, .aosx *))",
+"line-height"
+],
+[
+"",
+":where(.page) .eb:not(:where(.aosx, .aosx *)), :where(.page) .whead .eb",
+"font-size"
+],
+[
+"",
+":where(.page) .eb:not(:where(.aosx, .aosx *)), :where(.page) .whead .eb",
+"line-height"
+],
+[
+"",
+":where(.page) .svc:not(:where(.aosx, .aosx *)), :where(.page) .ctp",
+"font-size"
+],
+[
+"",
+":where(.page) #system",
+"padding-top"
+],
+[
+"",
+":where(.page) .abside",
+"padding-top"
+],
+[
+"",
+":where(.page) .ctin",
+"padding-top"
+],
+[
+"",
+":where(.page) .cth",
+"font-size"
+],
+[
+"",
+":where(.page) .cth",
+"line-height"
+],
+[
+"",
+":where(.page) .ctaddr",
+"font-size"
+],
+[
+"",
+":where(.page) .ctaddr",
+"line-height"
+],
+[
+"",
+":where(.page) .ctaddr",
+"letter-spacing"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"font-weight"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"font-size"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"line-height"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"font-family"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"padding-top"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"padding-right"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"padding-bottom"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"padding-left"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"border-top-left-radius"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"border-top-right-radius"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"border-bottom-right-radius"
+],
+[
+"",
+":where(.page) .ctopts a, :where(.page) .ctopts button",
+"border-bottom-left-radius"
+],
+[
+"",
+":where(.page) .ctp",
+"font-family"
+],
+[
+"",
+":where(.page) .ctp",
+"font-weight"
+],
+[
+"",
+":where(.page) .ctp",
+"font-size"
+],
+[
+"",
+":where(.page) .ctp",
+"line-height"
+],
+[
+"",
+":where(.page) .ctp",
+"padding-top"
+],
+[
+"",
+":where(.page) .ctp",
+"padding-right"
+],
+[
+"",
+":where(.page) .ctp",
+"padding-bottom"
+],
+[
+"",
+":where(.page) .ctp",
+"padding-left"
+],
+[
+"",
+":where(.page) .ctp",
+"border-top-left-radius"
+],
+[
+"",
+":where(.page) .ctp",
+"border-top-right-radius"
+],
+[
+"",
+":where(.page) .ctp",
+"border-bottom-right-radius"
+],
+[
+"",
+":where(.page) .ctp",
+"border-bottom-left-radius"
+],
+[
+"",
+"#system",
+"padding-top"
+],
+[
+"",
+".sg .sgsec",
+"padding-top"
+],
+[
+"",
+"#moment .one .oh h3",
+"line-height"
+],
+[
+"",
+".page .ev-title",
+"font-size"
+],
+[
+"",
+".page .ev-title",
+"line-height"
+],
+[
+"",
+".page .ev-title",
+"letter-spacing"
+],
+[
+"",
+".hw-ad.hq-vc .hq-big",
+"font-size"
+],
+[
+"",
+".hw-ad.hq-vc .hq-big",
+"line-height"
+],
+[
+"",
+".aosx .h2, .h2",
+"font-size"
+],
+[
+"",
+".aosx .h2, .h2",
+"line-height"
+],
+[
+"",
+".eb, .aosx .eb, .whead .eb",
+"font-size"
+],
+[
+"",
+".eb, .aosx .eb, .whead .eb",
+"line-height"
+],
+[
+"",
+".faq summary",
+"font-size"
+],
+[
+"",
+".faq summary",
+"line-height"
+],
+[
+"",
+"#moment",
+"padding-top"
+],
+[
+"",
+".page main > section:not(.band):not(.hero):not(#system), .page main > .stack > section:not(.band):not(#system)",
+"padding-top"
+],
+[
+"",
+".page main .band",
+"margin-top"
+],
+[
+"",
+".page main > #moment",
+"padding-top"
+],
+[
+"",
+".page .stack > .band.prob",
+"padding-top"
+],
+[
+"",
+"html body .page main.aos > section#moment.wrap.rv",
+"padding-top"
+],
+[
+"",
+"html body header.top a.vbook",
+"height"
+],
+[
+"",
+"html body header.top a.vbook",
+"padding-top"
+],
+[
+"",
+"html body header.top a.vbook",
+"padding-right"
+],
+[
+"",
+"html body header.top a.vbook",
+"padding-bottom"
+],
+[
+"",
+"html body header.top a.vbook",
+"padding-left"
+],
+[
+"",
+"html body header.top a.vbook",
+"font-size"
+],
+[
+"",
+".page .abtl",
+"padding-top"
+],
+[
+"",
+".page .vyr",
+"line-height"
+],
+[
+"",
+".page .vyr",
+"letter-spacing"
+],
+[
+"",
+".abt.abtleft section",
+"padding-top"
+],
+[
+"",
+".page .vyr",
+"font-size"
+],
+[
+"@(max-width: 760px)",
+".pres",
+"padding-left"
+],
+[
+"@(max-width: 760px)",
+".pres",
+"padding-right"
+],
+[
+"@(max-width: 760px)",
+"html body :is(.ctcopy, .ctopts a, .btn-s)",
+"font-size"
+],
+[
+"@(max-width: 760px)",
+"html body :is(.ctcopy, .ctopts a, .btn-s)",
+"height"
+],
+[
+"@(max-width: 760px)",
+"html body :is(.ctcopy, .ctopts a, .btn-s)",
+"padding-top"
+],
+[
+"@(max-width: 760px)",
+"html body :is(.ctcopy, .ctopts a, .btn-s)",
+"padding-right"
+],
+[
+"@(max-width: 760px)",
+"html body :is(.ctcopy, .ctopts a, .btn-s)",
+"padding-bottom"
+],
+[
+"@(max-width: 760px)",
+"html body :is(.ctcopy, .ctopts a, .btn-s)",
+"padding-left"
+],
+[
+"@(max-width: 760px)",
+"html body header.top a.vbook",
+"height"
+],
+[
+"@(max-width: 760px)",
+"html body header.top a.vbook",
+"padding-top"
+],
+[
+"@(max-width: 760px)",
+"html body header.top a.vbook",
+"padding-right"
+],
+[
+"@(max-width: 760px)",
+"html body header.top a.vbook",
+"padding-bottom"
+],
+[
+"@(max-width: 760px)",
+"html body header.top a.vbook",
+"padding-left"
+],
+[
+"@(max-width: 760px)",
+"html body header.top a.vbook",
+"font-size"
+],
+[
+"@(max-width: 760px)",
+"html body .eb",
+"font-size"
+],
+[
+"@(max-width: 760px)",
+"html body .page .h2, html body .aosx .h2",
+"font-size"
+],
+[
+"@(max-width: 760px)",
+"html body .page .h2, html body .aosx .h2",
+"line-height"
+],
+[
+"@(max-width: 760px)",
+"html body .aosx .end .d.h",
+"font-size"
+],
+[
+"",
+".page .abx",
+"padding-top"
+],
+[
+"",
+"html body section.end .row .pill",
+"font-size"
+],
+[
+"",
+"html body section.end .row .pill",
+"height"
+],
+[
+"",
+"html body section.end .row .pill",
+"padding-top"
+],
+[
+"",
+"html body section.end .row .pill",
+"padding-right"
+],
+[
+"",
+"html body section.end .row .pill",
+"padding-bottom"
+],
+[
+"",
+"html body section.end .row .pill",
+"padding-left"
+],
+[
+"@(max-width: 760px)",
+"html body section.end .row .pill",
+"font-size"
+],
+[
+"@(max-width: 760px)",
+"html body section.end .row .pill",
+"height"
+],
+[
+"@(max-width: 760px)",
+"html body section.end .row .pill",
+"padding-top"
+],
+[
+"@(max-width: 760px)",
+"html body section.end .row .pill",
+"padding-right"
+],
+[
+"@(max-width: 760px)",
+"html body section.end .row .pill",
+"padding-bottom"
+],
+[
+"@(max-width: 760px)",
+"html body section.end .row .pill",
+"padding-left"
+],
+[
+"",
+".testi",
+"padding-top"
+],
+[
+"",
+"html body section.testi",
+"padding-top"
+],
+[
+"",
+".page .ev .ev-h",
+"font-size"
+],
+[
+"",
+".page .ev .ev-h",
+"line-height"
+],
+[
+"@(max-width: 900px)",
+".page .ev .ev-h",
+"font-size"
+],
+[
+"",
+".wk2-it",
+"font-size"
+],
+[
+"",
+".wk2-it",
+"line-height"
+],
+[
+"",
+".wk2-it",
+"letter-spacing"
+],
+[
+"@(max-width: 900px)",
+".wk2-it",
+"font-size"
+],
+[
+"",
+".wk2-in",
+"padding-top"
+],
+[
+"",
+"html body main.wk2 > section.wk2-in",
+"padding-top"
+],
+[
+"",
+"html body #main.wk2.wk2 > section.wk2-in.wk2-in",
+"padding-top"
+],
+[
+"",
+".aosx.abt .abtlead",
+"font-size"
+],
+[
+"",
+".aosx.abt .abtlead",
+"line-height"
+],
+[
+"@(max-width: 900px)",
+".page .stack > #system",
+"margin-top"
+],
+[
+"",
+"html body .page main.aos > section#how.wrap",
+"padding-top"
+],
+[
+"",
+"html body .page main.aos > section#how.wrap",
+"margin-top"
+],
+[
+"",
+"html body .page main.aos > section#evolve.wrap",
+"padding-top"
+],
+[
+"",
+"html body .page main.aos > section#pricing.wrap",
+"padding-top"
+],
+[
+"",
+"html body .page main.aos > .aoswho",
+"margin-top"
+],
+[
+"",
+"html body .page main.aos > section#faq.wrap",
+"padding-top"
+],
+[
+"@(max-width: 900px)",
+"html body .page main.aos > section#how.wrap",
+"padding-top"
+],
+[
+"@(max-width: 900px)",
+"html body .page main.aos > section#evolve.wrap",
+"padding-top"
+],
+[
+"@(max-width: 900px)",
+"html body .page main.aos > section#pricing.wrap",
+"padding-top"
+],
+[
+"@(max-width: 900px)",
+"html body .page main.aos > .aoswho",
+"margin-top"
+],
+[
+"@(max-width: 900px)",
+"html body .page main.aos > section#faq.wrap",
+"padding-top"
+],
+[
+"",
+"html body section.testi.wrap",
+"padding-top"
+],
+[
+"",
+".menu p.mtag",
+"font-size"
+],
+[
+"",
+".menu p.mtag",
+"line-height"
+],
+[
+"",
+".menu a.msi",
+"width"
+],
+[
+"",
+".menu a.msi",
+"height"
+],
+[
+"",
+".menu a.msi",
+"border-top-left-radius"
+],
+[
+"",
+".menu a.msi",
+"border-top-right-radius"
+],
+[
+"",
+".menu a.msi",
+"border-bottom-right-radius"
+],
+[
+"",
+".menu a.msi",
+"border-bottom-left-radius"
+],
+[
+"",
+"#how .hw-t",
+"line-height"
+],
+[
+"",
+".page .sk3n",
+"font-size"
+],
+[
+"",
+".page .sk3n",
+"line-height"
+],
+[
+"",
+".page .sk3n",
+"letter-spacing"
+],
+[
+"",
+".page .hero .hsub .hl",
+"font-size"
+],
+[
+"",
+".page .hero .hsub .hl",
+"line-height"
+],
+[
+"",
+"#aos .aoscard .aoscta",
+"padding-top"
+],
+[
+"",
+".page #system .aoscard .aoscta",
+"padding-top"
+],
+[
+"",
+"#aos .aoscard .aossub",
+"font-size"
+],
+[
+"",
+"#aos .aoscard .aossub",
+"line-height"
+],
+[
+"",
+".page #system .aoscard .aossub",
+"font-size"
+],
+[
+"",
+".page #system .aoscard .aossub",
+"line-height"
+],
+[
+"",
+".page .sk3d .sk3n",
+"font-size"
+],
+[
+"",
+".page #skill .h2 .skai",
+"font-size"
+],
+[
+"",
+".page #pricing .v2add .v2h",
+"font-size"
+],
+[
+"",
+".page #pricing .v2add .v2h",
+"line-height"
+],
+[
+"",
+".page #pricing .v2add .v2h",
+"letter-spacing"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"align-items"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"min-height"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"padding-top"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"padding-right"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"padding-bottom"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"padding-left"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"border-top-left-radius"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"border-top-right-radius"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"border-bottom-right-radius"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"border-bottom-left-radius"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"font-size"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"line-height"
+],
+[
+"@(max-width: 900px)",
+".v2sticky .v2sb",
+"font-family"
+],
+[
+"",
+".cv .frame .fb.fbc .ct",
+"font-size"
+],
+[
+"",
+".cv .frame .fb.fbc .ct",
+"line-height"
+],
+[
+"",
+".cv .frame .fb.fbc .ct",
+"letter-spacing"
+]
+]

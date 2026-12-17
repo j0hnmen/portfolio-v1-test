@@ -36,20 +36,14 @@
 :where(.page) .eb:not(:where(.aosx, .aosx *)) {
   font-family: var(--text);
   font-weight: 400;
-  font-size: var(--fs-17);
-  line-height: 1.3;
   letter-spacing: 0.13em;
   text-transform: uppercase;
-  color: var(--blue);
 }
 :where(.page) .wrap:not(:where(.aosx, .aosx *)) {
   max-width: calc(var(--max) + 2 * var(--pad));
   margin: 0 auto;
   padding-left: var(--pad);
   padding-right: var(--pad);
-}
-:where(.page) section:not(:where(.aosx, .aosx *)) {
-  padding-top: clamp(140px, 18vh, 220px);
 }
 :where(.page) .top:not(:where(.aosx, .aosx *)) {
   position: sticky;
@@ -89,12 +83,9 @@
 }
 :where(.page) .pill:not(:where(.aosx, .aosx *)) {
   display: inline-flex;
-  align-items: center;
   gap: 10px;
   background: var(--ink);
   color: #f0f0f0;
-  border-radius: var(--r-pill);
-  padding: 12px 22px;
   font: 500 16px/1 var(--ui);
   text-decoration: none;
   transition:
@@ -644,8 +635,6 @@
 }
 :where(.page) .hsub .hl {
   margin-top: 16px;
-  font-size: var(--fs-24);
-  line-height: 1.4;
   color: var(--ink);
   max-width: 34ch;
 }
@@ -1054,9 +1043,7 @@
     0 6px 14px -4px rgba(0, 0, 0, 0.35);
 }
 :where(.page) .band {
-  padding-top: clamp(56px, 7vh, 84px);
   padding-bottom: clamp(56px, 7vh, 84px);
-  margin-top: clamp(110px, 14vh, 180px);
 }
 :where(.page) .band::before {
   left: calc(var(--pad) - clamp(28px, 4vw, 64px));
@@ -1104,7 +1091,6 @@
 }
 :where(.page) #system {
   z-index: 2;
-  margin-top: clamp(70px, 10vh, 120px);
 }
 :where(.page) #system .chat:not(:where(.aosx, .aosx *)) {
   box-shadow:
@@ -1129,9 +1115,6 @@
   :where(.page) .stack > .band.prob.under {
     transform: scale(0.95);
     filter: brightness(0.9);
-  }
-  :where(.page) #system {
-    margin-top: 45vh;
   }
   :where(.page) .stack .hold {
     display: block;
@@ -1209,10 +1192,6 @@
   align-items: center;
   gap: 10px;
 }
-:where(.page) .oh h3 {
-  font-size: 28px;
-  line-height: 1;
-}
 :where(.page) .one p {
   margin-top: 12px;
   font-size: var(--fs-17);
@@ -1246,10 +1225,6 @@
 }
 :where(.page) .one.dk .of .pr small {
   color: #9b97ff;
-}
-:where(.page) .of .pill {
-  padding: 11px 18px;
-  font-size: var(--fs-15);
 }
 @media (max-width: 900px) {
   :where(.page) .ones {
@@ -1421,7 +1396,6 @@
   box-shadow: 0 0 0 1px var(--line);
 }
 :where(.page) .h2:not(:where(.aosx, .aosx *)) {
-  letter-spacing: -0.02em;
   margin: 14px 0 0;
   max-width: 16em;
 }
@@ -1652,8 +1626,6 @@
 :where(.page) .plan .price {
   font-family: var(--display);
   font-weight: 700;
-  font-size: 50px;
-  line-height: 1;
   margin-top: 6px;
 }
 :where(.page) .plan .meta .av {
@@ -1733,9 +1705,6 @@
   margin-top: 28px;
   width: 100%;
   justify-content: center;
-  padding: 16px 22px;
-  font-size: var(--fs-17);
-  line-height: 1;
 }
 :where(.page) .plan .pill svg {
   width: 16px;
@@ -1850,9 +1819,6 @@
 :where(.page) .pill.w:hover:not(:where(.aosx, .aosx *)) {
   background: var(--blue);
   color: #fff;
-}
-:where(.page) #moment {
-  padding-top: clamp(48px, 7vh, 80px);
 }
 :where(.page) .plan.sig {
   box-shadow:
@@ -2120,9 +2086,6 @@
     transform: none;
   }
 }
-:where(.page) .hero:not(:where(.aosx, .aosx *)) {
-  padding-top: clamp(96px, 12vh, 130px);
-}
 :where(.page) .end:not(:where(.aosx, .aosx *)) {
   padding-top: clamp(120px, 17vh, 190px);
   padding-bottom: 0;
@@ -2183,10 +2146,6 @@
   font-size: var(--fs-display);
   line-height: 0.86;
 }
-:where(.page) .h2:not(:where(.aosx, .aosx *)) {
-  font-size: var(--fs-h2);
-  line-height: 0.95;
-}
 :where(.page) .abrows b,
 :where(.page) .abcols b,
 :where(.page) .fct:not(:where(.aosx, .aosx *)),
@@ -2215,14 +2174,8 @@
 }
 :where(.page) .eb:not(:where(.aosx, .aosx *)),
 :where(.page) .whead .eb {
-  font-size: var(--fs-h4);
-  line-height: 1.15;
   text-transform: none;
   letter-spacing: 0;
-}
-:where(.page) .svc:not(:where(.aosx, .aosx *)),
-:where(.page) .ctp {
-  font-size: var(--fs-20);
 }
 :where(.page) {
   overscroll-behavior-x: none;
@@ -2526,7 +2479,6 @@
   background: rgba(32, 32, 32, 0.35);
 }
 :where(.page) #system {
-  padding-top: 0;
   padding-bottom: 0;
 }
 :where(.page) .stack > .band.prob,
@@ -2758,9 +2710,6 @@ html.blueon :where(.page) .bluebg {
   line-height: 1.4;
   color: var(--ink);
 }
-:where(.page) .abside {
-  padding-top: clamp(120px, 17vh, 190px);
-}
 :where(.page) .abcols {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -2805,12 +2754,7 @@ html.blueon :where(.page) .bluebg {
 :where(.page) .ct {
   min-height: 100vh;
 }
-:where(.page) .ctin {
-  padding-top: clamp(150px, 20vh, 200px);
-}
 :where(.page) .cth {
-  font-size: clamp(84px, 14vw, 220px);
-  line-height: 0.84;
   margin: 22px 0 0;
 }
 :where(.page) .cth .mark svg {
@@ -2902,9 +2846,6 @@ html.blueon :where(.page) .bluebg {
 :where(.page) .ctaddr {
   font-family: var(--display);
   font-weight: 800;
-  font-size: var(--fs-h4);
-  line-height: 1;
-  letter-spacing: -0.005em;
 }
 :where(.page) .ca {
   position: absolute;
@@ -2934,8 +2875,6 @@ html.blueon :where(.page) .bluebg {
 :where(.page) .ctopts a,
 :where(.page) .ctopts button {
   font: 500 14px/1 var(--ui);
-  padding: 10px 14px;
-  border-radius: var(--r-pill);
   border: 0;
   cursor: pointer;
   background: rgba(32, 32, 32, 0.06);
@@ -2973,13 +2912,7 @@ html.blueon :where(.page) .bluebg {
   margin-right: 6px;
 }
 :where(.page) .ctp {
-  font-family: var(--display);
-  font-weight: 800;
   text-transform: uppercase;
-  font-size: var(--fs-20);
-  line-height: 1;
-  padding: 12px 18px;
-  border-radius: var(--r-pill);
   background: #fff;
   color: var(--ink);
   text-decoration: none;
@@ -3045,7 +2978,6 @@ html.blueon :where(.page) .bluebg {
   }
 }
 #system {
-  padding-top: 0;
   padding-bottom: 0;
 }
 #system .aosx#aos {
@@ -3059,9 +2991,6 @@ html.blueon :where(.page) .bluebg {
 .stack > .band.prob.under {
   transition: none;
   will-change: transform, opacity, filter;
-}
-.sg .sgsec {
-  padding-top: clamp(80px, 12vh, 140px);
 }
 .sgsw {
   display: grid;
@@ -3548,7 +3477,6 @@ html.blueon :where(.page) .bluebg {
   display: block;
 }
 #moment .one .oh h3 {
-  line-height: 0.8;
   margin: 0 !important;
 }
 #moment .one .oh {
@@ -4021,9 +3949,6 @@ html.darkon .burger i {
   font-family: var(--display);
   font-weight: 800;
   text-transform: uppercase;
-  font-size: 11.5cqw;
-  line-height: 0.88;
-  letter-spacing: -0.01em;
   overflow: hidden;
 }
 .page .ev-caret {

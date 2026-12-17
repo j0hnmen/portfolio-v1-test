@@ -1,60 +1,60 @@
 /* ==========================================================================
    SOCLE — rôles appliqués aux composants existants.
    Chaque règle dit quel rôle (token) prend quel élément du site.
-   Les !important ici ne servent qu'à passer devant le CSS hérité (10-30) ;
+   Les ici ne servent qu'à passer devant le CSS hérité (10-30) ;
    ils disparaissent quand un composant est réécrit proprement (phase 2).
    ========================================================================== */
 
 /* ---- Grille : un seul bord gauche ---------------------------------------- */
-.top { padding-left: max(var(--gutter), calc((100% - var(--container)) / 2)) !important;
-       padding-right: max(var(--gutter), calc((100% - var(--container)) / 2)) !important; }
-.pres { padding-left: var(--gutter) !important; padding-right: var(--gutter) !important; }
+.top { padding-left: max(var(--gutter), calc((100% - var(--container)) / 2));
+       padding-right: max(var(--gutter), calc((100% - var(--container)) / 2)); }
+.pres { padding-left: var(--gutter); padding-right: var(--gutter); }
 :where(.page) .wrap:not(:where(.aosx, .aosx *)) { --pad: var(--gutter); }
 
 /* ---- Titres (Mozer) ---------------------------------------------------- */
 .abth, .cth, .d.h {
-  font-size: var(--fs-display) !important; line-height: 0.86 !important; letter-spacing: var(--track-display) !important; }
+  font-size: var(--fs-display); line-height: 0.86; letter-spacing: var(--track-display); }
 .mk, .vyr, .wk2-it, .wk2-t {
-  font-size: var(--fs-h1) !important; line-height: 0.9 !important; letter-spacing: var(--track-display) !important; }
+  font-size: var(--fs-h1); line-height: 0.9; letter-spacing: var(--track-display); }
 h2.h2, .ev-h {
-  font-size: var(--fs-h2) !important; line-height: 0.95 !important; letter-spacing: var(--track-display) !important; }
+  font-size: var(--fs-h2); line-height: 0.95; letter-spacing: var(--track-display); }
 .hq-big, h3.ct, .ev-title, .evtt, .ev-caret, .sk3n, .price {
-  font-size: var(--fs-h3) !important; line-height: 1 !important; letter-spacing: var(--track-display) !important; }
+  font-size: var(--fs-h3); line-height: 1; letter-spacing: var(--track-display); }
 h3.d, .pi, .fct.d, .ctaddr, .v2h, details > summary {
-  font-size: var(--fs-h4) !important; line-height: 1 !important; letter-spacing: 0 !important; }
+  font-size: var(--fs-h4); line-height: 1; letter-spacing: 0; }
 
 /* ---- Sur-titre --------------------------------------------------------- */
-.eb, .fsub { font-size: var(--fs-eyebrow) !important; line-height: 1.2 !important; color: var(--blue) !important; }
+.eb, .fsub { font-size: var(--fs-eyebrow); line-height: 1.2; color: var(--blue); }
 
 /* ---- Boutons : 5 variantes -------------------------------------------- */
 /* L (plein noir / blanc) */
 .abtb, .aoscta, a.pill, .v2sb, button.p {
-  height: var(--btn-h) !important; min-height: 0 !important; padding: 0 var(--btn-px) !important;
-  font-family: var(--text) !important; font-size: var(--btn-fs) !important; line-height: 1 !important;
-  border-radius: var(--r-pill) !important; align-items: center !important; }
+  height: var(--btn-h); min-height: 0; padding: 0 var(--btn-px);
+  font-family: var(--text); font-size: var(--btn-fs); line-height: 1;
+  border-radius: var(--r-pill); align-items: center; }
 /* S */
-header.top a.vbook, .ctcopy, button.x, .ctp {
-  height: var(--btn-s-h) !important; min-height: 0 !important; padding: 0 var(--btn-s-px) !important;
-  font-family: var(--text) !important; font-size: var(--btn-s-fs) !important; font-weight: 400 !important; line-height: 1 !important;
-  border-radius: var(--r-pill) !important; align-items: center !important; }
+header.top a.vbook, .ctcopy, button.x, .ctp, .btn-s, .vx, .ctopts a {
+  height: var(--btn-s-h); min-height: 0; padding: 0 var(--btn-s-px);
+  font-family: var(--text); font-size: var(--btn-s-fs); font-weight: 400; line-height: 1;
+  border-radius: var(--r-pill); align-items: center; }
 /* Icône ronde */
 a.msi, button.nav.prev, button.nav.next {
-  width: var(--btn-icon) !important; height: var(--btn-icon) !important; border-radius: 50% !important; }
+  width: var(--btn-icon); height: var(--btn-icon); border-radius: 50%; }
 
 /* ---- Texte (Akke) ------------------------------------------------------ */
-.abtlead, p.hl { font-size: var(--fs-h4) !important; line-height: 1.2 !important; }   /* grand chapô */
-.aossub, .mtag { font-size: var(--fs-24) !important; line-height: 1.3 !important; }    /* sous-titre */
-.skai { font-size: 1em !important; }                                                   /* reste dans la taille du titre */
-.subtxt { font-size: var(--fs-h3) !important; }
+.abtlead, p.hl { font-size: var(--fs-h4); line-height: 1.2 !important; }   /* hérité : .hl */   /* grand chapô */
+.aossub, .mtag { font-size: var(--fs-24); line-height: 1.3; }    /* sous-titre */
+.skai { font-size: 1em; }                                                   /* reste dans la taille du titre */
+.subtxt { font-size: var(--fs-h3); }
 
 /* ---- Rythme vertical : 2 espacements de section ------------------------ */
 .page main > section:not(.hero):not(:first-child),
 .page main > .stack > section,
 .page main > .aosx:not(:first-child) {
-  padding-top: var(--section) !important; margin-top: 0 !important; }
-.page main > .aosx:first-child > section { padding-top: var(--hero-top) !important; }
-.page main > section:first-child, .page main > section.hero { padding-top: var(--hero-top) !important; }
-.page main > .stack > section#system, .page main > section#moment { padding-top: var(--section-tight) !important; }
-.pres section.testi { padding-top: var(--section) !important; }
-section.pres:not(.pres-page) { padding-top: 0 !important; }
-.pres .abt > section.wrap { padding-top: var(--section) !important; padding-bottom: 0 !important; }
+  padding-top: var(--section); margin-top: 0 !important; }   /* hérité : .aoswho, #aos */
+.page main > .aosx:first-child > section { padding-top: var(--hero-top); }
+.page main > section:first-child, .page main > section.hero { padding-top: var(--hero-top); }
+.page main > .stack > section#system, .page main > section#moment { padding-top: var(--section-tight); }
+.pres section.testi { padding-top: var(--section); }
+section.pres:not(.pres-page) { padding-top: 0; }
+.pres .abt > section.wrap { padding-top: var(--section); padding-bottom: 0; }
